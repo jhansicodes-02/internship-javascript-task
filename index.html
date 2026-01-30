@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+
+</head>
+<body>
+
+  <header>
+    <h1 id="greeting">Welcome to My Portfolio</h1>
+    <button id="darkModeBtn">Toggle Dark Mode</button>
+  </header>
+
+  <section class="profile">
+    <img src="images/profile.jpg" alt="Profile Image" id="profileImg">
+    <p>Hello! I am a web developer.</p>
+  </section>
+
+  <section>
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="email" id="email" placeholder="Enter your email">
+      <textarea id="message" placeholder="Enter your message"></textarea>
+      <button type="submit">Send</button>
+      <p id="formMessage"></p>
+    </form>
+  </section>
+
+  <section>
+    <button id="clickBtn">Click Me</button>
+    <p>Button clicked <span id="clickCount">0</span> times</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
